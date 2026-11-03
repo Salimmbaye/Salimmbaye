@@ -47,4 +47,4 @@ Organization name: NorthStar Lending, Inc.
 
  elhadjisalimmbaye@gmail.com · [LinkedIn](https://www.linkedin.com/in/salim-mbaye-9922a8181/)
 
-<sub>Portfolio projects use fictional companies and invented data to demonstrate methodology.</sub>
+
